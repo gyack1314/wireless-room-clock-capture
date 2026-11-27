@@ -1,0 +1,14 @@
+{"received": 10131, "kind": "sync", "source": "a", "data": {"boot": 1, "ref": "root", "epoch": "R1", "t1": 10000, "t2": 11436, "t3": 11480, "t4": 10128}}
+{"received": 11202, "kind": "sync", "source": "b", "data": {"boot": 1, "ref": "root", "epoch": "R1", "t1": 11000, "t2": 12220, "t3": 12256, "t4": 11168}}
+{"received": 11400, "kind": "reserve", "source": "desk", "data": {"id": "duet", "rooms": ["north", "south"], "center": 28000, "before_us": 1600, "after_us": 1600, "tolerance_us": 105}}
+{"received": 11880, "kind": "armed", "source": "a", "data": {"id": "duet", "boot": 1, "ref_epoch": "R1", "start_tick": 28000, "end_tick": 31250}}
+{"received": 11881, "kind": "armed", "source": "b", "data": {"id": "duet", "boot": 1, "ref_epoch": "R1", "start_tick": 27900, "end_tick": 31100}}
+{"received": 13400, "kind": "reference_lost", "source": "b", "data": {"epoch": "R1", "last_seen": 11202}}
+{"received": 15200, "kind": "sync", "source": "b", "data": {"boot": 1, "ref": "local-s", "epoch": "S7", "t1": 22000, "t2": 16300, "t3": 16336, "t4": 22073}}
+{"received": 18000, "kind": "reserve", "source": "desk", "data": {"id": "solo", "rooms": ["south"], "center": 29800, "before_us": 500, "after_us": 900, "tolerance_us": 200}}
+{"received": 26000, "kind": "reference_switch", "source": "b", "data": {"boot": 1, "from_epoch": "R1", "to_epoch": "S7", "observed": 25750}}
+{"received": 32055, "kind": "clip", "source": "a", "data": {"session": "duet", "id": "a1", "boot": 1, "epoch": "R1", "local": [28000, 31250], "gaps": []}}
+{"received": 32100, "kind": "clip", "source": "b", "data": {"session": "duet", "id": "b1", "boot": 1, "epoch": "S7", "local": [27900, 30650], "gaps": [[29200, 29825]]}}
+{"received": 34100, "kind": "boot", "source": "b", "data": {"boot": 2, "start_tick": 0}}
+{"received": 35100, "kind": "sync", "source": "b", "data": {"boot": 1, "ref": "root", "epoch": "R1", "t1": 12420, "t2": 13639, "t3": 13671, "t4": 12579}}
+{"received": 42200, "kind": "clip", "source": "b", "data": {"session": "solo", "id": "b2", "boot": 2, "epoch": "S7", "local": [2200, 3700], "gaps": []}}

@@ -1,0 +1,67 @@
+{
+  "devices": {
+    "a": {
+      "room": "north",
+      "ppm": 28
+    },
+    "b": {
+      "room": "south",
+      "ppm": 42
+    },
+    "c": {
+      "room": "south",
+      "ppm": 36
+    }
+  },
+  "references": {
+    "root": {
+      "epoch": "R1"
+    },
+    "local-s": {
+      "epoch": "S7"
+    }
+  },
+  "paths": {
+    "a-root": {
+      "up": [
+        28,
+        61
+      ],
+      "down": [
+        21,
+        45
+      ]
+    },
+    "b-root": {
+      "up": [
+        47,
+        118
+      ],
+      "down": [
+        20,
+        44
+      ]
+    },
+    "b-local-s": {
+      "up": [
+        16,
+        30
+      ],
+      "down": [
+        12,
+        26
+      ]
+    }
+  },
+  "clips": {
+    "a1": "clips/a1.wav",
+    "b1": "clips/b1.wav",
+    "b2": "clips/b2.wav"
+  },
+  "frame_period_us": 125,
+  "files": {
+    "clips/a1.wav": "f3d86e40d82d8230bad300e47ab9dafd8c652a6722d4a53aca12f9ba4679e6d4",
+    "clips/b1.wav": "8262064f6c5a6f26bab1c0787355acbffd71bbdc30fbb9eb4a45c659e26a9a06",
+    "clips/b2.wav": "beb84770e7ae12f4673c7a351263315e7e5aeaa4abe80eeddc342ba146a2850e"
+  }
+}
